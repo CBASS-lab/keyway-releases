@@ -1,5 +1,11 @@
 # Keyway changelog
 
+## v5.3 (2026-12-20)
+- Host Game shows the join code again (Host Online is on by default; if hosting fails the lobby opens offline).
+- Version number in the bottom-right corner.
+- New steampunk key-and-gear icon for the game.
+- Grabbing is always click to pick up, click to throw (hold-to-grab setting removed).
+
 ## v5.2 (2026-12-20)
 - Getting hit now knocks you down right away, in every trial.
 - Pin Duel: shots fire the instant you click, and you shoot a small glowing brass slug instead of the long pin, with a muzzle flash and lighter recoil.

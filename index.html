@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyway: download</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #17120c; --panel: #221a11; --line: #4a3a24;
+    --brass: #dbb870; --brass-deep: #a9833f; --ink: #f3e9d6; --muted: #b9a888;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: radial-gradient(ellipse at top, #2c2115 0%, var(--bg) 60%) fixed;
+    color: var(--ink); font: 17px/1.55 Fredoka, system-ui, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 80px; }
+  h1 {
+    font: 76px/1 'Lilita One', Fredoka, sans-serif; margin: 0; letter-spacing: 1px;
+    color: var(--brass); text-shadow: 0 3px 0 #5b4423, 0 10px 30px rgba(219,184,112,.18);
+  }
+  .tag { color: var(--muted); font-size: 19px; margin: 10px 0 34px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 26px 28px; margin-bottom: 22px; }
+  .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; justify-content: space-between; }
+  .ver { font: 15px Fredoka; color: var(--muted); }
+  .ver b { font: 30px 'Lilita One', sans-serif; color: var(--ink); display: block; letter-spacing: .5px; }
+  .btn {
+    display: inline-block; text-decoration: none; font: 600 20px Fredoka; color: #24190b;
+    background: linear-gradient(#ecd08f, var(--brass) 45%, var(--brass-deep)); border-radius: 12px;
+    padding: 15px 26px; box-shadow: 0 4px 0 #6b4f22, 0 8px 22px rgba(0,0,0,.35);
+  }
+  .btn:hover { filter: brightness(1.07); }
+  .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #6b4f22; }
+  .alt { display: block; margin-top: 10px; font-size: 14px; color: var(--muted); }
+  a { color: var(--brass); }
+  h2 { font: 26px 'Lilita One', sans-serif; color: var(--brass); margin: 0 0 12px; letter-spacing: .4px; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 5px 0; }
+  .note { color: var(--muted); font-size: 15px; }
+  kbd { background: #33271a; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; font: 14px Fredoka; }
+  #log h3 { font: 20px 'Lilita One', sans-serif; margin: 22px 0 4px; color: var(--ink); letter-spacing: .3px; }
+  #log h3:first-child { margin-top: 4px; }
+  #log h3 .new { font: 600 12px Fredoka; background: var(--brass); color: #24190b; border-radius: 6px; padding: 2px 7px; margin-left: 8px; vertical-align: 3px; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 34px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>KEYWAY</h1>
+  <p class="tag">A brass-and-gears party game for up to 4 players, on the couch or online.</p>
+
+  <section class="card hero">
+    <div class="ver">Latest version<b id="ver">…</b><span id="date"></span></div>
+    <div>
+      <a class="btn" href="https://github.com/CBASS-lab/keyway-releases/releases/latest/download/Keyway-Launcher.zip">Download the launcher</a>
+      <span class="alt">Windows 10/11 · keeps itself up to date · <a id="direct" href="https://github.com/CBASS-lab/keyway-releases/releases/latest">game zip only</a></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Install</h2>
+    <ol>
+      <li>Download the launcher and unzip it anywhere, for example to your Desktop.</li>
+      <li>Double-click <b>Keyway.bat</b>. The first run downloads the game (about 70 MB).</li>
+      <li>From then on, always start Keyway with <b>Keyway.bat</b>. It checks for a new version, updates if there is one, then starts the game. Your name, settings, levels and hats stay put.</li>
+    </ol>
+    <p class="note">If Windows says "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</p>
+  </section>
+
+  <section class="card">
+    <h2>Play together online</h2>
+    <ol>
+      <li>Everyone runs <b>Keyway.bat</b> first so you're all on the same version.</li>
+      <li>The host picks <b>Play Online</b> &gt; <b>Host a Game</b> and reads out the join code from the lobby.</li>
+      <li>Everyone else picks <b>Play Online</b> &gt; <b>Join a Game</b> and types the code.</li>
+      <li>Up to 4 players total, mixing couch and online seats. CPUs fill the empty ones.</li>
+    </ol>
+    <p class="note">Controls: <kbd>WASD</kbd> move, <kbd>Space</kbd> jump or roll, <kbd>Shift</kbd> sprint, left click hit, right click grab and throw, <kbd>Esc</kbd> back. Controllers work too.</p>
+  </section>
+
+  <section class="card">
+    <h2>What's new</h2>
+    <div id="log"><p class="note">Loading the changelog…</p></div>
+  </section>
+
+  <footer>Made by CBASS-lab · <a href="https://github.com/CBASS-lab/keyway-releases/releases">all releases</a></footer>
+</main>
+<script>
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+
+  fetch('latest.json', { cache: 'no-store' }).then(r => r.json()).then(j => {
+    document.getElementById('ver').textContent = j.version;
+    if (j.date) document.getElementById('date').textContent = 'Released ' + j.date;
+    document.getElementById('direct').href = 'https://github.com/CBASS-lab/keyway-releases/releases/latest/download/Keyway-' + j.version + '.zip';
+  }).catch(() => { document.getElementById('ver').textContent = 'see releases'; });
+
+  fetch('CHANGELOG.md', { cache: 'no-store' }).then(r => r.text()).then(md => {
+    let html = '', inList = false, first = true;
+    for (const raw of md.split(/\r?\n/)) {
+      const line = raw.trim();
+      if (line.startsWith('## ')) {
+        if (inList) { html += '</ul>'; inList = false; }
+        html += '<h3>' + inline(line.slice(3)) + (first ? '<span class="new">LATEST</span>' : '') + '</h3>';
+        first = false;
+      } else if (line.startsWith('- ')) {
+        if (!inList) { html += '<ul>'; inList = true; }
+        html += '<li>' + inline(line.slice(2)) + '</li>';
+      } else if (line && !line.startsWith('# ')) {
+        if (inList) { html += '</ul>'; inList = false; }
+        html += '<p>' + inline(line) + '</p>';
+      }
+    }
+    if (inList) html += '</ul>';
+    document.getElementById('log').innerHTML = html;
+  }).catch(() => {
+    document.getElementById('log').innerHTML = '<p class="note">See <a href="https://github.com/CBASS-lab/keyway-releases/releases">the releases page</a>.</p>';
+  });
+</script>
+</body>
+</html>

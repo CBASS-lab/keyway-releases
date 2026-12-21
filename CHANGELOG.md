@@ -1,5 +1,9 @@
 # Keyway changelog
 
+## v5.4 (2026-12-20)
+- Resolution is now a dropdown list of common sizes, with no duplicate entries and no Hz.
+- Native resolution fixed: it uses your monitor's real size.
+
 ## v5.3 (2026-12-20)
 - Host Game shows the join code again (Host Online is on by default; if hosting fails the lobby opens offline).
 - Version number in the bottom-right corner.

@@ -1,5 +1,16 @@
 # Keyway changelog
 
+## v5.5 (2026-12-20)
+- New trial Marble Rally replaces Safecracker: race brass bearing balls down a winding track, bump rivals off.
+- Knockdowns are real ragdolls now.
+- If you get downed while carrying someone, they drop free on their feet.
+- Hot Rivet: big warning before it blows (glow, shake, sparks, faster ticking, 3-2-1), and the rivet goes to the last player who fell off.
+- Dodgeball: balls stop bouncing away so you can grab them, and hits knock harder.
+- Bets stay hidden once locked in, then all flip over together.
+- Clock Tower online: each player's camera follows their own climber.
+- The 6 special characters are selectable again, and lobby card text no longer hides behind the buttons.
+- Online: Enter on the join screen no longer seats you on arrow keys, rejoining gives your old seat and controls back, and players aren't dropped as quickly.
+
 ## v5.4 (2026-12-20)
 - Resolution is now a dropdown list of common sizes, with no duplicate entries and no Hz.
 - Native resolution fixed: it uses your monitor's real size.

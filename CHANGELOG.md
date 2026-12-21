@@ -1,5 +1,9 @@
 # Keyway changelog
 
+## v5.2 (2026-12-20)
+- Getting hit now knocks you down right away, in every trial.
+- Pin Duel: shots fire the instant you click, and you shoot a small glowing brass slug instead of the long pin, with a muzzle flash and lighter recoil.
+
 ## v5.1 (2026-12-20)
 - Illustrated slot machine in the betting hub.
 - Longer carry when you grab someone, and the throw goes where you aim.

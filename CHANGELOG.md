@@ -1,5 +1,21 @@
 # Keyway changelog
 
+## v6.0.1-alpha (2026-12-22)
+- Fixed: characters were invisible in most trials. All 14 characters and all 14 sumo bodies now show everywhere, near and far.
+- New trial: Four-Way Gearball replaces Filings Frenzy in the extras. Everyone guards a goal. Smash the gear ball into a rival's goal and keep it out of yours.
+- All 14 character models repaired: no more torn waist on Obsidian, stretched arms on Old King Ratchet or see-through gaps.
+- Hats sit better: they no longer cover Old King Ratchet's eyes, and Gilda's bun tucks under them. Six hats have new, better models.
+- Softer sounds: falling out is a short low thunk now, and sword clashes, the start whistle and grinding gears are quieter.
+- Online: if you leave or lose connection you can rejoin right away and get your own seat back. Typing a new join code replaces the old one.
+- You can pause in the betting hub and on the trial intro. Unplugging a controller pauses the game, and skipped trials give bets back.
+- Shields and spawn protection now really block hits, and carried players can't pick things up or paint tiles.
+- Fixed places to get stuck or stand safely: the Sweeper post, Key Thief pillars and Pin Duel crates.
+- Menus: trial names and hints are readable on bright backgrounds, everything fits on small square windows, and controllers can work the practice picker and match setup.
+- Coming from v5.5: your hats and other cosmetics carry over. Levels are now per character, so each one starts at level 1.
+- Everyone needs this version to play together online.
+- 3D models made with Meshy (meshy.ai), CC BY 4.0.
+- This is an alpha, so expect a few rough edges.
+
 ## v6.0-alpha (2026-12-21)
 - All 14 characters are brand new, with new models and textures, plus a bouncy sumo body for each of them in Spring Sumo.
 - Levels and unlocks: play as a character to level it up to 10. There are 126 hats, outfits, keys and blades to earn, and they show in every trial and online.

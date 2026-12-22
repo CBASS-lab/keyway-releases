@@ -1,5 +1,23 @@
 # Keyway changelog
 
+## v6.0-alpha (2026-12-21)
+- All 14 characters are brand new, with new models and textures, plus a bouncy sumo body for each of them in Spring Sumo.
+- Levels and unlocks: play as a character to level it up to 10. There are 126 hats, outfits, keys and blades to earn, and they show in every trial and online.
+- 28 new hats, 15 wind-up keys, 15 key blades and a crown for whoever is in the lead.
+- Spring Sumo rebuilt from the ground up with round, bouncy bodies.
+- Betting redone: new betting screens and a 3D slot machine, payouts fixed, and double or nothing is gone.
+- Better balance: winning a trial always beats losing it, and last place can't steal the whole match from a big leader in The Final Turn.
+- Every character has its own weight, speed and power, and one passive perk.
+- CPU difficulty slider from 1 to 10, in Match Setup and Settings, for solo and online. It starts at 4, which is easier than before.
+- Shorter trials: no trial runs longer than 3 minutes.
+- A default match is now the main ten trials plus The Final Turn. The other ten are extras you can switch on in Match Setup.
+- Marble Rally has a new track, and races never move anyone ahead of the checkpoint they reached.
+- All menus and the in-game display redone, with a color wheel for your crosshair.
+- Online: signing in is more reliable when you host or join. Everyone needs this version to play together.
+- Loads faster between trials and draws less, so it runs lighter with the new characters.
+- 3D models made with Meshy (meshy.ai), CC BY 4.0.
+- This is an alpha, so expect a few rough edges.
+
 ## v5.5 (2026-12-20)
 - New trial Marble Rally replaces Safecracker: race brass bearing balls down a winding track, bump rivals off.
 - Knockdowns are real ragdolls now.

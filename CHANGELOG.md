@@ -1,5 +1,27 @@
 # Keyway changelog
 
+## v7.1-alpha (2026-12-23)
+- Every arena, the menus and the betting room have new painted textures and lighting, and the characters stand out from the floor.
+- Marble Rally is rebuilt: a 3 km track with loops, a corkscrew, lava jumps, boost pads and real physics. The good lines are much faster than the safe ones, and nobody gets moved forward for free.
+- You can always tell where you're facing: your own ring and arrow, an outline, and your reach on the floor that lights up when somebody is in it. Light aim help is on by default and the host can turn it off.
+- New betting menu. Bet, buy a round upgrade, or sabotage somebody for 50 teeth: Lead Pants, Butterfingers, Greased Boots, Loose Screw or Bad Fuse.
+- High Roller: bid in secret for the rule of the round. Sudden Death, Overdrive, Low Gravity, Heavy Hitters or Double Stakes.
+- Vote on the next trial, and pay to knock a life off somebody before life trials.
+- Things to throw drop into the arenas: steam bomb, oil can, magnet, spring mine, anvil and a wind-up chicken. Catch them and send them back.
+- The Master Plug. Slow to carry, flattens everyone in its way.
+- Replay of the best throw after a trial, slow motion on the winning knockout, a camera flight over the arena before each trial and a close-up of the winner.
+- Your teeth go in a bank after each match. Spend them on the new Characters page, which also shows levels, stats and unlocks.
+- The slot machine talks back when you lose. You can switch it off.
+- Take over a minute to press READY and everyone gets to read the sign over your head.
+- New extra trial: Llama Drama. Turn it on in Server Settings.
+- KING OF THE PLUG trucker cap for everybody who plays the alpha.
+- Big leads are safer: in the finale the vault pays at most a quarter of the leader's teeth instead of everything in it.
+- Lives are now one more than the number of players.
+- Strong characters throw big ones properly. A caught ball counts as an out. In Spring Loaded the edge catches you before you roll off by yourself, and bumps throw you less far. Guns are held in both hands.
+- Esc shows who's in the game and their ping, and the host can kick. Your own settings stay yours online.
+- Characters sidestep, walk backwards and tumble with more physics.
+- Everyone needs this version to play together online.
+
 ## v7.0.1-alpha (2026-12-22)
 - Closer camera with 5 or 6 players. Key Thief follows your own character up close, with an arrow to the key when it's off your screen, and the other arenas no longer zoom out as far.
 - You can copy and paste join codes: the lobby has a Copy Code button, and the join screen takes Ctrl+V or its Paste button. Typing works more reliably too, and your code stays after a failed try.

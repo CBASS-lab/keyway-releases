@@ -18,7 +18,7 @@
 
 ## v6.0-alpha (2026-12-21)
 - All 14 characters are brand new, with new models and textures, plus a bouncy sumo body for each of them in Spring Sumo.
-- Levels and unlocks: play as a character to level it up to 10. There are 126 hats, outfits, keys and blades to earn, and they show in every trial and online.
+- Levels and unlocks: play as a character to level it up to 10 and earn hats, outfits, keys and blades that show in every trial and online. Hats carry over. Levels are now per character and start at 1.
 - 28 new hats, 15 wind-up keys, 15 key blades and a crown for whoever is in the lead.
 - Spring Sumo rebuilt from the ground up with round, bouncy bodies.
 - Betting redone: new betting screens and a 3D slot machine, payouts fixed, and double or nothing is gone.

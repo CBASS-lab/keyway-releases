@@ -1,5 +1,16 @@
 # Keyway changelog
 
+## v7.0.1-alpha (2026-12-22)
+- Closer camera with 5 or 6 players. Key Thief follows your own character up close, with an arrow to the key when it's off your screen, and the other arenas no longer zoom out as far.
+- You can copy and paste join codes: the lobby has a Copy Code button, and the join screen takes Ctrl+V or its Paste button. Typing works more reliably too, and your code stays after a failed try.
+- You can take back READY in the lobby, before a trial and after locking in a bet. Do it during the short "Starting in" countdown and the start is called off.
+- What's yours is only on your screen: menus, settings, lit-up buttons, character select, XP, unlocks and key hints. Everyone still sees scores, results, who's ready, levels and what people are wearing.
+- Opening a menu online no longer pauses everyone else.
+- If joining fails, the game shows the real reason instead of always blaming the code.
+- Slow connections get more time to join, and if the normal connection is blocked the game tries a second way.
+- The launcher checks the game files every time and downloads the game again if something is missing or damaged.
+- Everyone needs this version to play together online.
+
 ## v7.0-alpha (2026-12-22)
 - Online bets are private now: nobody else can see what you bet, or who you back, until the results.
 - New trial names: Last Pin Standing, Spring Loaded, Brass Barrage, Wrecking Ball, Crown Control, Clash of Keys, Coin Rush, The Master Cut and Gear Ball. The trials themselves are the same.

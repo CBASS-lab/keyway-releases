@@ -1,5 +1,18 @@
 # Keyway changelog
 
+## v7.0-alpha (2026-12-22)
+- Online bets are private now: nobody else can see what you bet, or who you back, until the results.
+- New trial names: Last Pin Standing, Spring Loaded, Brass Barrage, Wrecking Ball, Crown Control, Clash of Keys, Coin Rush, The Master Cut and Gear Ball. The trials themselves are the same.
+- The bounty is gone. Being in the lead no longer costs you teeth when someone else wins.
+- Characters rebalanced: heavy ones win less often, light ones win more often, and several perks were adjusted.
+- Rivet throws 35% harder.
+- Carrying depends on who carries whom. A light character carrying a heavy one slows right down, and a strong one carrying a light one barely notices.
+- Crosshair: type a hex color, pick a swatch, or copy and paste a whole crosshair as a code.
+- Characters no longer sink into the floor on the main menu and results screens.
+- Name tags are easier to read on gold floors.
+- Everyone needs this version to play together online.
+- This is an alpha, so expect a few rough edges.
+
 ## v6.0.1-alpha (2026-12-22)
 - Fixed: characters were invisible in most trials. All 14 characters and all 14 sumo bodies now show everywhere, near and far.
 - New trial: Four-Way Gearball replaces Filings Frenzy in the extras. Everyone guards a goal. Smash the gear ball into a rival's goal and keep it out of yours.

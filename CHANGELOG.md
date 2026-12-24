@@ -1,5 +1,21 @@
 # Keyway changelog
 
+## v8.0.1-alpha (2026-12-24)
+- The game is called Overwound now (working title). The launcher and your save stay the same.
+- Every trial, the menus and the slot machine moved inside a giant clock tower, with new floors, machines, light and camera flights. Teeth are now called gears.
+- The main eleven trials stay, the old extra ones are gone. Every trial gets harder as its clock runs. Marble Rally is the exception: it's a race.
+- Key Thief is now Gear Thief, and The Master Cut is now Final Tick.
+- One super strong drop in eight of the trials, and that's it. Run over it and it's yours: Mega Mitt, Shockwave, Pull Wave or Speed Boots. No more small stuff all over the floor. About once a match the Master Plug comes instead.
+- Crown Control: in the last 30 seconds a red button pops up outside the drum. Jump on it and the middle flips over with everyone who's on it.
+- Spring Loaded: mashing Space doesn't win anymore. Bump beats slam, slam beats brace, brace beats bump.
+- Marble Rally: you keep your speed through the twist, and the ball only rolls the way it moves.
+- The menu stays up until everyone is ready and the count is over, then the camera swings in and it starts.
+- Sword hits sound like metal.
+- Betting: bets on somebody else pay much more than betting on yourself while you lead. Your bets share one total, and nobody sees them before the results.
+- XP after every match, with levels up to 10. New hats, swords and keys that move.
+- Weak graphics cards start on Low by themselves.
+- Everyone needs this version to play together online.
+
 ## v7.1-alpha (2026-12-23)
 - Every arena, the menus and the betting room have new painted textures and lighting, and the characters stand out from the floor.
 - Marble Rally is rebuilt: a 3 km track with loops, a corkscrew, lava jumps, boost pads and real physics. The good lines are much faster than the safe ones, and nobody gets moved forward for free.

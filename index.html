@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keyway: a party game for 2 to 6 players</title>
+<title>Clocktower Minigames: a party game for 2 to 6 players</title>
 <meta name="description" content="Eleven trials inside a giant clock tower. Bet your gears, throw your friends off things, cut the Master Key. For Windows, on one couch or online.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Keyway">
+<meta property="og:title" content="Clocktower Minigames">
 <meta property="og:description" content="Eleven trials inside a giant clock tower. Bet your gears, throw your friends off things, cut the Master Key. 2 to 6 players, on one couch or online.">
 <meta property="og:url" content="https://cbass-lab.github.io/keyway-releases/">
 <meta property="og:image" content="https://cbass-lab.github.io/keyway-releases/img/share.jpg">
@@ -39,7 +39,7 @@
   .hero { background: linear-gradient(#2c2115, var(--bg)); border-bottom: 1px solid var(--line); overflow: hidden; }
   .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: 540px; position: relative; }
   .hero-text { padding: 48px 0; position: relative; z-index: 1; }
-  h1 { font-size: clamp(64px, 10vw, 108px); line-height: 1; letter-spacing: 1px; color: var(--brass); text-shadow: 0 4px 0 #5b4423; }
+  h1 { font-size: clamp(54px, 6.9vw, 74px); line-height: 1; max-width: 6.5em; letter-spacing: 1px; color: var(--brass); text-shadow: 0 4px 0 #5b4423; }
   .tag { font-size: 21px; line-height: 1.45; margin: 14px 0 28px; max-width: 30ch; }
   .hero-pic { position: absolute; left: 47%; top: 0; bottom: 0; width: 640px; background: url(img/hero.webp) center bottom / cover;
     -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); }
@@ -88,6 +88,7 @@
   @media (max-width: 820px) {
     .hero .wrap { display: block; min-height: 0; }
     .hero-text { padding: 32px 0 20px; }
+    h1 { font-size: min(13.3vw, 64px); }
     .hero-pic { position: static; width: auto; height: 300px; margin: 0 -24px; background-position: center 85%;
       -webkit-mask-image: linear-gradient(transparent, #000 16%); mask-image: linear-gradient(transparent, #000 16%); }
     section { padding-top: 48px; }
@@ -107,7 +108,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <h1>KEYWAY</h1>
+      <h1>CLOCKTOWER MINIGAMES</h1>
       <p class="tag">You've been shrunk inside a giant clock tower. Bet your gears, win the trials, cut the Master Key.</p>
       <a class="btn" href="https://github.com/CBASS-lab/keyway-releases/releases/latest/download/Keyway-Launcher.zip">Download the launcher</a>
       <p class="facts"><b id="ver">Latest version</b><span id="date"></span><br>Windows 10 or 11 · 2 to 6 players, on one couch or online</p>
@@ -124,7 +125,7 @@
       <li><h3>2. Double-click Keyway.bat</h3><p class="muted">The first time, it downloads the game (<span id="size">about 680&nbsp;MB</span>) and starts it.</p></li>
       <li><h3>3. Always start it that way</h3><p class="muted">The launcher updates the game by itself. Your name, settings, levels and cosmetics stay.</p></li>
     </ol>
-    <p class="note"><b>"Windows protected your PC"?</b> Click <b>More info</b>, then <b>Run anyway</b>. And if the game calls itself <b>Overwound</b>, you're in the right place: that's its working title.</p>
+    <p class="note"><b>"Windows protected your PC"?</b> Click <b>More info</b>, then <b>Run anyway</b>. The launcher file is still called <b>Keyway.bat</b>, and the game says <b>Overwound</b> until the next update. It's all the same game.</p>
   </section>
 
   <section class="two">

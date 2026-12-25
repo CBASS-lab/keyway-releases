@@ -1,4 +1,4 @@
-# Keyway changelog
+# Clocktower Minigames changelog
 
 ## v8.0.2-alpha (2026-12-24)
 - Clockwork Climb is a lot taller, and the clock tower now goes deep down below it.

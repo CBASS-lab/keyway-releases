@@ -8,6 +8,6 @@ After that, always start the game with Keyway.bat. It updates the game by itself
 Your name, settings, levels and cosmetics are kept between updates.
 
 If Windows shows "Windows protected your PC", click "More info", then "Run anyway".
-Older names you may still see: Keyway and Overwound. It's all the same game.
+Keyway is the game's old name. It's the same game.
 
 Download page: https://cbass-lab.github.io/keyway-releases/

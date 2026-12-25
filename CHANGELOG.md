@@ -1,5 +1,17 @@
 # Clocktower Minigames changelog
 
+## v8.0.3-alpha (2026-12-24)
+- The game is called Clocktower Minigames now. The launcher and your save stay the same.
+- Marble Rally: run over an egg and you have an item, then use it with right click: boulder, chicken, giant ball, oil or swap places. Two Steam Cannons shoot you ahead, and nothing in the clock tower blocks your view of the track anymore.
+- Dodgeball: the lock goes to the player under your crosshair and stays there.
+- The mouse can't leave the game window during a match anymore.
+- Edges are a lot smoother on High and Ultra.
+- The betting menu lists everybody in order of who is winning.
+- Coin Rush: all sides pay out the same now, no matter where you stand.
+- Seven new cosmetics that move.
+- The game gets its graphics ready before the first match, so there is less stutter in the first round.
+- Everyone needs this version to play together online.
+
 ## v8.0.2-alpha (2026-12-24)
 - Clockwork Climb is a lot taller, and the clock tower now goes deep down below it.
 - Clockwork Climb has traps now, and only traps. Run over one and it's yours, then drop it with the Hit button for whoever climbs behind you.

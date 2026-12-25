@@ -3,130 +3,227 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keyway: download</title>
+<title>Keyway: a party game for 2 to 6 players</title>
+<meta name="description" content="Eleven trials inside a giant clock tower. Bet your gears, throw your friends off things, cut the Master Key. For Windows, on one couch or online.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Keyway">
+<meta property="og:description" content="Eleven trials inside a giant clock tower. Bet your gears, throw your friends off things, cut the Master Key. 2 to 6 players, on one couch or online.">
+<meta property="og:url" content="https://cbass-lab.github.io/keyway-releases/">
+<meta property="og:image" content="https://cbass-lab.github.io/keyway-releases/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17120c">
+<link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lilita+One&display=swap" rel="stylesheet">
 <style>
   :root {
+    color-scheme: dark;
     --bg: #17120c; --panel: #221a11; --line: #4a3a24;
-    --brass: #dbb870; --brass-deep: #a9833f; --ink: #f3e9d6; --muted: #b9a888;
+    --brass: #dbb870; --brass-deep: #a9833f; --ink: #f3e9d6; --muted: #c0b092;
+    --title: 'Lilita One', Fredoka, system-ui, sans-serif;
   }
   * { box-sizing: border-box; }
-  body {
-    margin: 0; background: radial-gradient(ellipse at top, #2c2115 0%, var(--bg) 60%) fixed;
-    color: var(--ink); font: 17px/1.55 Fredoka, system-ui, sans-serif;
-  }
-  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 80px; }
-  h1 {
-    font: 76px/1 'Lilita One', Fredoka, sans-serif; margin: 0; letter-spacing: 1px;
-    color: var(--brass); text-shadow: 0 3px 0 #5b4423, 0 10px 30px rgba(219,184,112,.18);
-  }
-  .tag { color: var(--muted); font-size: 19px; margin: 10px 0 34px; }
-  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 26px 28px; margin-bottom: 22px; }
-  .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; justify-content: space-between; }
-  .ver { font: 15px Fredoka; color: var(--muted); }
-  .ver b { font: 30px 'Lilita One', sans-serif; color: var(--ink); display: block; letter-spacing: .5px; }
-  .btn {
-    display: inline-block; text-decoration: none; font: 600 20px Fredoka; color: #24190b;
-    background: linear-gradient(#ecd08f, var(--brass) 45%, var(--brass-deep)); border-radius: 12px;
-    padding: 15px 26px; box-shadow: 0 4px 0 #6b4f22, 0 8px 22px rgba(0,0,0,.35);
-  }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 Fredoka, system-ui, sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--brass); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; border-radius: 6px; }
+  h1, h2, h3 { font-family: var(--title); font-weight: 400; margin: 0; text-wrap: balance; }
+  h2 { font-size: 34px; line-height: 1.15; color: var(--brass); }
+  h3 { font-size: 20px; line-height: 1.25; letter-spacing: .2px; }
+  p { margin: 0; }
+  .muted { color: var(--muted); }
+  section { padding-top: 64px; }
+  .lead { color: var(--muted); max-width: 75ch; margin-top: 8px; }
+
+  .hero { background: linear-gradient(#2c2115, var(--bg)); border-bottom: 1px solid var(--line); overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: 540px; position: relative; }
+  .hero-text { padding: 48px 0; position: relative; z-index: 1; }
+  h1 { font-size: clamp(64px, 10vw, 108px); line-height: 1; letter-spacing: 1px; color: var(--brass); text-shadow: 0 4px 0 #5b4423; }
+  .tag { font-size: 21px; line-height: 1.45; margin: 14px 0 28px; max-width: 30ch; }
+  .hero-pic { position: absolute; left: 47%; top: 0; bottom: 0; width: 640px; background: url(img/hero.webp) center bottom / cover;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); }
+  .btn { display: inline-block; text-decoration: none; font: 600 21px Fredoka, system-ui, sans-serif; color: #24190b;
+    background: linear-gradient(#ecd08f, var(--brass) 45%, var(--brass-deep)); border-radius: 12px; padding: 16px 28px; box-shadow: 0 4px 0 #6b4f22; }
   .btn:hover { filter: brightness(1.07); }
   .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #6b4f22; }
-  .alt { display: block; margin-top: 10px; font-size: 14px; color: var(--muted); }
-  a { color: var(--brass); }
-  h2 { font: 26px 'Lilita One', sans-serif; color: var(--brass); margin: 0 0 12px; letter-spacing: .4px; }
-  ol, ul { padding-left: 22px; margin: 8px 0; }
-  li { margin: 5px 0; }
-  .note { color: var(--muted); font-size: 15px; }
-  kbd { background: #33271a; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; font: 14px Fredoka; }
-  #log h3 { font: 20px 'Lilita One', sans-serif; margin: 22px 0 4px; color: var(--ink); letter-spacing: .3px; }
-  #log h3:first-child { margin-top: 4px; }
-  #log h3 .new { font: 600 12px Fredoka; background: var(--brass); color: #24190b; border-radius: 6px; padding: 2px 7px; margin-left: 8px; vertical-align: 3px; }
-  footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 34px; }
+  .facts { margin-top: 18px; font-size: 15px; color: var(--muted); }
+  .facts b { color: var(--ink); font-weight: 600; }
+
+  .steps { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .steps li { border-top: 3px solid var(--brass-deep); padding-top: 14px; }
+  .steps h3 { margin-bottom: 4px; }
+  .note { margin-top: 24px; background: var(--panel); border-radius: 12px; padding: 14px 18px; font-size: 16px; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .two ol { padding-left: 22px; margin: 16px 0 0; }
+  .two ol li { margin: 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin-top: 14px; }
+  th, td { text-align: left; padding: 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 500; padding-right: 16px; }
+  thead th { font-size: 14px; color: var(--muted); }
+
+  .trials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 22px; margin-top: 26px; }
+  .trials img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; margin-bottom: 10px; background: var(--panel); }
+  .trials p { color: var(--muted); font-size: 16px; line-height: 1.4; }
+  .finale { grid-column: span 2; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; }
+  .finale img { margin: 0; }
+  .between { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 44px; }
+  .between p { color: var(--muted); margin-top: 4px; }
+
+  #log { margin-top: 20px; max-width: 78ch; }
+  #log ul { padding-left: 20px; margin: 10px 0 0; }
+  #log li { margin: 6px 0; }
+  #log .date { font: 15px Fredoka, system-ui, sans-serif; color: var(--muted); margin-left: 10px; }
+  #log .latest { margin-bottom: 26px; }
+  #log details { border-top: 1px solid var(--line); }
+  #log details:last-child { border-bottom: 1px solid var(--line); }
+  #log summary { cursor: pointer; padding: 12px 4px; font: 19px var(--title); }
+  #log summary:hover { color: var(--brass); }
+  #log details ul { margin: 0 0 18px; }
+
+  footer { margin-top: 72px; border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 15px; color: var(--muted); }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+  @media (max-width: 820px) {
+    .hero .wrap { display: block; min-height: 0; }
+    .hero-text { padding: 32px 0 20px; }
+    .hero-pic { position: static; width: auto; height: 300px; margin: 0 -24px; background-position: center 85%;
+      -webkit-mask-image: linear-gradient(transparent, #000 16%); mask-image: linear-gradient(transparent, #000 16%); }
+    section { padding-top: 48px; }
+    h2 { font-size: 30px; }
+    .steps, .between, .two { grid-template-columns: 1fr; }
+    .two { gap: 48px; }
+    .trials { grid-template-columns: 1fr 1fr; gap: 22px 14px; }
+    .finale { grid-column: 1 / -1; }
+  }
+  @media (max-width: 480px) {
+    .btn { display: block; text-align: center; }
+    .finale { grid-template-columns: 1fr; gap: 10px; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <h1>KEYWAY</h1>
-  <p class="tag">A brass-and-gears party game for 2 to 6 players, on the couch or online.</p>
-
-  <section class="card hero">
-    <div class="ver">Latest version<b id="ver">…</b><span id="date"></span></div>
-    <div>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>KEYWAY</h1>
+      <p class="tag">You've been shrunk inside a giant clock tower. Bet your gears, win the trials, cut the Master Key.</p>
       <a class="btn" href="https://github.com/CBASS-lab/keyway-releases/releases/latest/download/Keyway-Launcher.zip">Download the launcher</a>
-      <span class="alt">Windows 10/11 · keeps itself up to date · <a id="direct" href="https://github.com/CBASS-lab/keyway-releases/releases/latest">game zip only</a></span>
+      <p class="facts"><b id="ver">Latest version</b><span id="date"></span><br>Windows 10 or 11 · 2 to 6 players, on one couch or online</p>
+    </div>
+    <div class="hero-pic" role="img" aria-label="Four of the characters in front of the big brass vault door"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="install">
+    <h2>Get it running</h2>
+    <ol class="steps">
+      <li><h3>1. Unzip the launcher</h3><p class="muted">Put the folder anywhere you like, for example on your Desktop.</p></li>
+      <li><h3>2. Double-click Keyway.bat</h3><p class="muted">The first time, it downloads the game (<span id="size">about 680&nbsp;MB</span>) and starts it.</p></li>
+      <li><h3>3. Always start it that way</h3><p class="muted">The launcher updates the game by itself. Your name, settings, levels and cosmetics stay.</p></li>
+    </ol>
+    <p class="note"><b>"Windows protected your PC"?</b> Click <b>More info</b>, then <b>Run anyway</b>. And if the game calls itself <b>Overwound</b>, you're in the right place: that's its working title.</p>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Play online</h2>
+      <ol>
+        <li>Everyone starts <b>Keyway.bat</b>, so you're all on the same version.</li>
+        <li>One of you picks <b>Host Game</b> and shares the join code from the lobby.</li>
+        <li>Everyone else picks <b>Join Game</b> and types or pastes the code.</li>
+      </ol>
+      <p class="muted" style="margin-top:14px">Couch and online players can mix, up to 6 in total. CPU players can fill the empty seats.</p>
+    </div>
+    <div>
+      <h2>Controls</h2>
+      <table>
+        <thead><tr><th></th><th>Keyboard and mouse</th><th>Controller</th></tr></thead>
+        <tbody>
+          <tr><th>Move</th><td>WASD</td><td>Left stick</td></tr>
+          <tr><th>Jump or roll</th><td>Space</td><td>A</td></tr>
+          <tr><th>Sprint</th><td>Shift</td><td>Click left stick</td></tr>
+          <tr><th>Hit</th><td>Left click</td><td>X or RT</td></tr>
+          <tr><th>Grab and throw</th><td>Right click</td><td>LT</td></tr>
+          <tr><th>Menu</th><td>Esc</td><td>Start</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <section class="card">
-    <h2>What it is</h2>
-    <ul>
-      <li>Ten trials and a finale: arena brawls, a marble race with loops and lava, dodgeball, sword fights, a climb and more. Eleven extra trials to switch on.</li>
-      <li>14 characters with their own weight, speed and perk, and hats, trails and outfits to earn or buy.</li>
-      <li>Between trials you bet pretend teeth, buy upgrades, sabotage your friends and bid to change the rules. No real money anywhere.</li>
-    </ul>
+  <section id="trials">
+    <h2>Ten trials and a finale</h2>
+    <p class="lead">Each one is a different room of the clock, and most get nastier the longer they run.</p>
+    <div class="trials">
+      <div><img loading="lazy" src="img/marble-rally.webp" alt=""><h3>Marble Rally</h3><p>Race 3 km downhill through loops and over lava.</p></div>
+      <div><img loading="lazy" src="img/spring-loaded.webp" alt=""><h3>Spring Loaded</h3><p>Belly-bump everyone off a swinging wheel.</p></div>
+      <div><img loading="lazy" src="img/clash-of-keys.webp" alt=""><h3>Clash of Keys</h3><p>A sword fight on a clock face. Mind the hand.</p></div>
+      <div><img loading="lazy" src="img/clockwork-climb.webp" alt=""><h3>Clockwork Climb</h3><p>Up the tower, with molten brass rising below you.</p></div>
+      <div><img loading="lazy" src="img/wrecking-ball.webp" alt=""><h3>Wrecking Ball</h3><p>Dodgeball. Catch one and the thrower loses a life.</p></div>
+      <div><img loading="lazy" src="img/brass-barrage.webp" alt=""><h3>Brass Barrage</h3><p>A shootout behind cover that won't stay put.</p></div>
+      <div><img loading="lazy" src="img/crown-control.webp" alt=""><h3>Crown Control</h3><p>Hold the middle alone, until somebody flips it.</p></div>
+      <div><img loading="lazy" src="img/gear-thief.webp" alt=""><h3>Gear Thief</h3><p>Hang on to the big gear while everyone hunts you.</p></div>
+      <div><img loading="lazy" src="img/coin-rush.webp" alt=""><h3>Coin Rush</h3><p>Shove coins over your edge. Dodge the giant one.</p></div>
+      <div><img loading="lazy" src="img/last-pin-standing.webp" alt=""><h3>Last Pin Standing</h3><p>Remember which tiles lit up. The rest drop.</p></div>
+      <div class="finale"><img loading="lazy" src="img/final-tick.webp" alt=""><div><h3>Final Tick</h3><p>The finale. Haul key blanks to the cutter before time runs out. Whoever has the most gears afterwards wins the match.</p></div></div>
+    </div>
+    <div class="between">
+      <div><h3>Bet your gears</h3><p>Between trials, bet on yourself or a rival, pull the slot machine or sabotage a friend. Pretend gears only, no real money anywhere.</p></div>
+      <div><h3>14 characters</h3><p>All open from the start. Each has its own weight, speed, power and perk.</p></div>
+      <div><h3>Things to wear</h3><p>Level up your characters and earn hats, wind-up keys, swords, trails and outfits.</p></div>
+    </div>
   </section>
 
-  <section class="card">
-    <h2>Install</h2>
-    <ol>
-      <li>Download the launcher and unzip it anywhere, for example to your Desktop.</li>
-      <li>Double-click <b>Keyway.bat</b>. The first run downloads the game (about 365 MB).</li>
-      <li>From then on, always start Keyway with <b>Keyway.bat</b>. It checks for a new version, updates if there is one, then starts the game. Your name, settings, levels and hats stay put.</li>
-    </ol>
-    <p class="note">If Windows says "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</p>
-  </section>
-
-  <section class="card">
-    <h2>Play together online</h2>
-    <ol>
-      <li>Everyone runs <b>Keyway.bat</b> first so you're all on the same version.</li>
-      <li>The host picks <b>Host Game</b> and reads out the join code from the lobby.</li>
-      <li>Everyone else picks <b>Join Game</b> and types or pastes the code.</li>
-      <li>2 to 6 players total, mixing couch and online seats. CPUs can fill the empty ones.</li>
-    </ol>
-    <p class="note">Controls: <kbd>WASD</kbd> move, <kbd>Space</kbd> jump or roll, <kbd>Shift</kbd> sprint, left click hit, right click grab, throw and catch, <kbd>Esc</kbd> menu. Controllers work too.</p>
-  </section>
-
-  <section class="card">
+  <section id="news">
     <h2>What's new</h2>
-    <div id="log"><p class="note">Loading the changelog…</p></div>
+    <div id="log"><p class="muted">Loading…</p></div>
   </section>
-
-  <footer>Made by CBASS-lab · <a href="https://github.com/CBASS-lab/keyway-releases/releases">all releases</a></footer>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>Made by CBASS-lab</span>
+    <a id="direct" href="https://github.com/CBASS-lab/keyway-releases/releases/latest">Game zip without the launcher</a>
+    <a href="https://github.com/CBASS-lab/keyway-releases/releases">All versions</a>
+  </div>
+</footer>
+
 <script>
+  const REPO = 'CBASS-lab/keyway-releases';
+  const $ = id => document.getElementById(id);
   const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  const nice = v => v.replace(/-alpha$/, ' ALPHA');
+  const day = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+  const text = r => { if (!r.ok) throw new Error(r.status); return r.text(); };
 
-  fetch('latest.json', { cache: 'no-store' }).then(r => r.json()).then(j => {
-    document.getElementById('ver').textContent = j.version;
-    if (j.date) document.getElementById('date').textContent = 'Released ' + j.date;
-    document.getElementById('direct').href = 'https://github.com/CBASS-lab/keyway-releases/releases/latest/download/Keyway-' + j.version + '.zip';
-  }).catch(() => { document.getElementById('ver').textContent = 'see releases'; });
+  fetch('latest.json', { cache: 'no-store' }).then(text).then(JSON.parse).then(j => {
+    $('ver').textContent = nice(j.version);
+    if (j.date) $('date').textContent = ' · ' + day(j.date);
+    $('direct').href = `https://github.com/${REPO}/releases/latest/download/Keyway-${j.version}.zip`;
+  }).catch(() => {});
 
-  fetch('CHANGELOG.md', { cache: 'no-store' }).then(r => r.text()).then(md => {
-    let html = '', inList = false, first = true;
-    for (const raw of md.split(/\r?\n/)) {
-      const line = raw.trim();
-      if (line.startsWith('## ')) {
-        if (inList) { html += '</ul>'; inList = false; }
-        html += '<h3>' + inline(line.slice(3)) + (first ? '<span class="new">LATEST</span>' : '') + '</h3>';
-        first = false;
-      } else if (line.startsWith('- ')) {
-        if (!inList) { html += '<ul>'; inList = true; }
-        html += '<li>' + inline(line.slice(2)) + '</li>';
-      } else if (line && !line.startsWith('# ')) {
-        if (inList) { html += '</ul>'; inList = false; }
-        html += '<p>' + inline(line) + '</p>';
-      }
-    }
-    if (inList) html += '</ul>';
-    document.getElementById('log').innerHTML = html;
+  fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(text).then(JSON.parse).then(r => {
+    const zip = r.assets.find(a => /^Keyway-v.*\.zip$/.test(a.name));
+    if (zip) $('size').textContent = Math.round(zip.size / 1048576) + '\u00a0MB';
+  }).catch(() => {});
+
+  // CHANGELOG.md: "## version (date)" followed by "- " lines, newest first. The release script adds to it.
+  fetch('CHANGELOG.md', { cache: 'no-store' }).then(text).then(md => {
+    const versions = md.split(/^## /m).slice(1).map(part => {
+      const [head, ...lines] = part.split(/\r?\n/);
+      const [, name, date] = head.match(/^(\S+)(?:\s+\((.+)\))?/);
+      const items = lines.filter(l => l.startsWith('- ')).map(l => `<li>${inline(l.slice(2))}</li>`).join('');
+      return { title: esc(nice(name)) + (date ? `<span class="date">${day(date)}</span>` : ''), list: `<ul>${items}</ul>` };
+    });
+    if (!versions.length) throw new Error('empty');
+    $('log').innerHTML = versions.map((v, i) => i
+      ? `<details><summary>${v.title}</summary>${v.list}</details>`
+      : `<div class="latest"><h3>${v.title}</h3>${v.list}</div>`).join('');
   }).catch(() => {
-    document.getElementById('log').innerHTML = '<p class="note">See <a href="https://github.com/CBASS-lab/keyway-releases/releases">the releases page</a>.</p>';
+    $('log').innerHTML = `<p>See <a href="https://github.com/${REPO}/releases">all versions</a> on GitHub.</p>`;
   });
 </script>
 </body>

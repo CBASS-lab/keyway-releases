@@ -12,7 +12,7 @@
 
 ## v8.0.1-alpha (2026-12-24)
 - The game is called Overwound now (working title). The launcher and your save stay the same.
-- Every trial, the menus and the slot machine moved inside a giant clock tower, with new floors, machines, light and camera flights. Teeth are now called gears.
+- Every trial, the menus and the slot machine moved inside a giant clock tower, with new floors, machines, light and camera flights.
 - The main eleven trials stay, the old extra ones are gone. Every trial gets harder as its clock runs. Marble Rally is the exception: it's a race.
 - Key Thief is now Gear Thief, and The Master Cut is now Final Tick.
 - One super strong drop in eight of the trials, and that's it. Run over it and it's yours: Mega Mitt, Shockwave, Pull Wave or Speed Boots. No more small stuff all over the floor. About once a match the Master Plug comes instead.
@@ -24,29 +24,27 @@
 - Betting: bets on somebody else pay much more than betting on yourself while you lead. Your bets share one total, and nobody sees them before the results.
 - XP after every match, with levels up to 10. New hats, swords and keys that move.
 - Weak graphics cards start on Low by themselves.
-- Everyone needs this version to play together online.
 
 ## v7.1-alpha (2026-12-23)
 - Every arena, the menus and the betting room have new painted textures and lighting, and the characters stand out from the floor.
 - Marble Rally is rebuilt: a 3 km track with loops, a corkscrew, lava jumps, boost pads and real physics. The good lines are much faster than the safe ones, and nobody gets moved forward for free.
 - You can always tell where you're facing: your own ring and arrow, an outline, and your reach on the floor that lights up when somebody is in it. Light aim help is on by default and the host can turn it off.
-- New betting menu. Bet, buy a round upgrade, or sabotage somebody for 50 teeth: Lead Pants, Butterfingers, Greased Boots, Loose Screw or Bad Fuse.
+- New betting menu. Bet, buy a round upgrade, or sabotage somebody for 50 gears: Lead Pants, Butterfingers, Greased Boots, Loose Screw or Bad Fuse.
 - High Roller: bid in secret for the rule of the round. Sudden Death, Overdrive, Low Gravity, Heavy Hitters or Double Stakes.
 - Vote on the next trial, and pay to knock a life off somebody before life trials.
 - Things to throw drop into the arenas: steam bomb, oil can, magnet, spring mine, anvil and a wind-up chicken. Catch them and send them back.
 - The Master Plug. Slow to carry, flattens everyone in its way.
 - Replay of the best throw after a trial, slow motion on the winning knockout, a camera flight over the arena before each trial and a close-up of the winner.
-- Your teeth go in a bank after each match. Spend them on the new Characters page, which also shows levels, stats and unlocks.
+- Your gears go in a bank after each match. Spend them on the new Characters page, which also shows levels, stats and unlocks.
 - The slot machine talks back when you lose. You can switch it off.
 - Take over a minute to press READY and everyone gets to read the sign over your head.
 - New extra trial: Llama Drama. Turn it on in Server Settings.
 - KING OF THE PLUG trucker cap for everybody who plays the alpha.
-- Big leads are safer: in the finale the vault pays at most a quarter of the leader's teeth instead of everything in it.
+- Big leads are safer: in the finale the vault pays at most a quarter of the leader's gears instead of everything in it.
 - Lives are now one more than the number of players.
 - Strong characters throw big ones properly. A caught ball counts as an out. In Spring Loaded the edge catches you before you roll off by yourself, and bumps throw you less far. Guns are held in both hands.
 - Esc shows who's in the game and their ping, and the host can kick. Your own settings stay yours online.
 - Characters sidestep, walk backwards and tumble with more physics.
-- Everyone needs this version to play together online.
 
 ## v7.0.1-alpha (2026-12-22)
 - Closer camera with 5 or 6 players. Key Thief follows your own character up close, with an arrow to the key when it's off your screen, and the other arenas no longer zoom out as far.
@@ -57,20 +55,17 @@
 - If joining fails, the game shows the real reason instead of always blaming the code.
 - Slow connections get more time to join, and if the normal connection is blocked the game tries a second way.
 - The launcher checks the game files every time and downloads the game again if something is missing or damaged.
-- Everyone needs this version to play together online.
 
 ## v7.0-alpha (2026-12-22)
 - Online bets are private now: nobody else can see what you bet, or who you back, until the results.
 - New trial names: Last Pin Standing, Spring Loaded, Brass Barrage, Wrecking Ball, Crown Control, Clash of Keys, Coin Rush, The Master Cut and Gear Ball. The trials themselves are the same.
-- The bounty is gone. Being in the lead no longer costs you teeth when someone else wins.
+- The bounty is gone. Being in the lead no longer costs you gears when someone else wins.
 - Characters rebalanced: heavy ones win less often, light ones win more often, and several perks were adjusted.
 - Rivet throws 35% harder.
 - Carrying depends on who carries whom. A light character carrying a heavy one slows right down, and a strong one carrying a light one barely notices.
 - Crosshair: type a hex color, pick a swatch, or copy and paste a whole crosshair as a code.
 - Characters no longer sink into the floor on the main menu and results screens.
 - Name tags are easier to read on gold floors.
-- Everyone needs this version to play together online.
-- This is an alpha, so expect a few rough edges.
 
 ## v6.0.1-alpha (2026-12-22)
 - Fixed: characters were invisible in most trials. All 14 characters and all 14 sumo bodies now show everywhere, near and far.
@@ -84,9 +79,6 @@
 - Fixed places to get stuck or stand safely: the Sweeper post, Key Thief pillars and Pin Duel crates.
 - Menus: trial names and hints are readable on bright backgrounds, everything fits on small square windows, and controllers can work the practice picker and match setup.
 - Coming from v5.5: your hats and other cosmetics carry over. Levels are now per character, so each one starts at level 1.
-- Everyone needs this version to play together online.
-- 3D models made with Meshy (meshy.ai), CC BY 4.0.
-- This is an alpha, so expect a few rough edges.
 
 ## v6.0-alpha (2026-12-21)
 - All 14 characters are brand new, with new models and textures, plus a bouncy sumo body for each of them in Spring Sumo.
@@ -101,10 +93,8 @@
 - A default match is now the main ten trials plus The Final Turn. The other ten are extras you can switch on in Match Setup.
 - Marble Rally has a new track, and races never move anyone ahead of the checkpoint they reached.
 - All menus and the in-game display redone, with a color wheel for your crosshair.
-- Online: signing in is more reliable when you host or join. Everyone needs this version to play together.
+- Online: signing in is more reliable when you host or join.
 - Loads faster between trials and draws less, so it runs lighter with the new characters.
-- 3D models made with Meshy (meshy.ai), CC BY 4.0.
-- This is an alpha, so expect a few rough edges.
 
 ## v5.5 (2026-12-20)
 - New trial Marble Rally replaces Safecracker: race brass bearing balls down a winding track, bump rivals off.
@@ -134,10 +124,10 @@
 ## v5.1 (2026-12-20)
 - Illustrated slot machine in the betting hub.
 - Longer carry when you grab someone, and the throw goes where you aim.
-- Opening the vault costs teeth.
+- Opening the vault costs gears.
 
 ## v5 (2026-12-20)
-- Teeth economy: betting hub with underdog odds, the Jackpot Vault, double or nothing, a bounty on the leader, and a x3 finale.
+- Gear economy: betting hub with underdog odds, the Jackpot Vault, double or nothing, a bounty on the leader, and a x3 finale.
 - Game Properties screen: rules plus all 21 trials on or off before a match.
 - Lobby flow: host presses START, everyone readies up, and you return to the lobby after each match.
 - Settings tabs (Gameplay, Video, Display, Audio, UI, Crosshair, Controls, Profile) with a full crosshair editor and share codes.

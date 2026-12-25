@@ -1,5 +1,15 @@
 # Keyway changelog
 
+## v8.0.2-alpha (2026-12-24)
+- Clockwork Climb is a lot taller, and the clock tower now goes deep down below it.
+- Clockwork Climb has traps now, and only traps. Run over one and it's yours, then drop it with the Hit button for whoever climbs behind you.
+- Dodgeball: 5 lives at most, no matter how many players.
+- Coin Rush: coins are easier to push over your edge.
+- Betting pays a bit more, and the slot machine does too. The chances are the same as before.
+- When you lose, the slot machine tells you what it thinks of you, right on its sign.
+- Twelve new cosmetics that move: Top Hat, Golden Crown, Antenna, Traffic Cone, Pip's and Rivet's hats, swords for Rivet and Gilda, and keys for Cogsworth, Ratchet, Brassbeard and everybody.
+- Everyone needs this version to play together online.
+
 ## v8.0.1-alpha (2026-12-24)
 - The game is called Overwound now (working title). The launcher and your save stay the same.
 - Every trial, the menus and the slot machine moved inside a giant clock tower, with new floors, machines, light and camera flights. Teeth are now called gears.

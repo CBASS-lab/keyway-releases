@@ -1,5 +1,12 @@
 # Clocktower Minigames changelog
 
+## v8.0.3.1-alpha (2026-12-25)
+- Brass Barrage: the CPUs play fair now. Low levels aim worse, react slower and dodge less, and they don't all pick on the same player.
+- Brass Barrage: more walls to hide behind, and a low wall around the edge, so nobody falls off anymore.
+- Old King Ratchet is weaker: his shoves and throws hit softer, and he's easier to shove.
+- Pip's arms look right again.
+- Everyone needs this version to play together online.
+
 ## v8.0.3-alpha (2026-12-24)
 - The game is called Clocktower Minigames now. The launcher and your save stay the same.
 - Marble Rally: run over an egg and you have an item, then use it with right click: boulder, chicken, giant ball, oil or swap places. Two Steam Cannons shoot you ahead, and nothing in the clock tower blocks your view of the track anymore.

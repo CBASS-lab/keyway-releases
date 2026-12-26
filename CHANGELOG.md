@@ -1,5 +1,19 @@
 # Clocktower Minigames changelog
 
+## v8.0.4-alpha (2026-12-26)
+- Two new trials. Run Down: crank the key in a rival's back and steal their turns. Cuckoo Chicken: catch eggs in front of a giant cuckoo clock and get out of the way when the birds fire. They take the places of Coin Rush and Spring Loaded.
+- Marble Rally: new track, faster and steeper, with a flaming chicken that hunts whoever is in first. You steer yourself through the loops, the jumps and the cannon now, and the camera follows. Players far behind get a little help to catch up.
+- Ties get settled: overtime or a showdown decides who wins, so nobody loses points to a tie anymore.
+- Betting is a real machine in the clock tower now, and so are the results. Bets on yourself pay fair odds for 2 to 6 players.
+- Slot machine: nine new moving symbols and new payouts. Three keys hit the jackpot, a pair pays 2x, three alike pay 4x to 12x. The insults stay up long enough to read.
+- Last place's free spin is a big wheel in its own scene.
+- Clockwork Climb: the first floors are easier, and a miss there costs seconds instead of a life. Burning a second time puts you out.
+- Last Pin Standing: 4 lives, and the drum shoots back.
+- Cleaner character models, better fitting hats, and lots of rebuilt cosmetics that move.
+- New light in the arenas, and the main menu sits on a big gear.
+- A normal hit doesn't cancel a home run hit anymore.
+- Everyone needs this version to play together online.
+
 ## v8.0.3.1-alpha (2026-12-25)
 - Brass Barrage: the CPUs play fair now. Low levels aim worse, react slower and dodge less, and they don't all pick on the same player.
 - Brass Barrage: more walls to hide behind, and a low wall around the edge, so nobody falls off anymore.

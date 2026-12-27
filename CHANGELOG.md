@@ -1,5 +1,22 @@
 # Clocktower Minigames changelog
 
+## v8.0.5-alpha (2026-12-27)
+- The game is called Rigged & Ready now, and everything is a casino: new maps, new menus, new models for all 14 characters. Your save, levels and looks carry over.
+- New trial, Cash Out: the player with the most chips runs for the gold door while everybody else shoots. It takes the place of Run Down.
+- Ten trials get nastier as the clock runs down, with new traps and dangers on every map.
+- Most trials have new names: Last Chip Standing, Chip Thief, Hit Me, Royal Flush, Crap Shoot, Cut the Deck, Golden Goose, Jackpot Climb, Roulette Rally and The Final Table.
+- Vote for the next trial. A tie goes to the reel.
+- Gears are chips now, and there are a lot more of them to win. Sabotage somebody and finish ahead of them to get paid.
+- Betting happens around one big casino table, and nobody sees your bets.
+- Bigger slot machine with new symbols, a longer jackpot show, and The Drop: fill the steam gauge and drop a chip for up to 10x, or for everybody.
+- Roulette Rally: big drops, higher speed and a steadier camera.
+- The last one to press ready before a trial wears a sign with an insult on it.
+- Grabs: mash to break free, and a throw takes longer to charge.
+- New rare hats to earn, and hats sit on heads properly.
+- Press F9 to save the last replay as a video clip.
+- Results slips show where every chip came from.
+- Everyone needs this version to play together online.
+
 ## v8.0.4-alpha (2026-12-26)
 - Two new trials. Run Down: crank the key in a rival's back and steal their turns. Cuckoo Chicken: catch eggs in front of a giant cuckoo clock and get out of the way when the birds fire. They take the places of Coin Rush and Spring Loaded.
 - Marble Rally: new track, faster and steeper, with a flaming chicken that hunts whoever is in first. You steer yourself through the loops, the jumps and the cannon now, and the camera follows. Players far behind get a little help to catch up.

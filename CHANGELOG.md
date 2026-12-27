@@ -4,7 +4,7 @@
 - Feet plant while you run instead of skating over the floor. At a full sprint there is still some sliding, less than before for almost everybody
 - Shoes stand on the painted floor in Chip Thief, Final Table and Hit Me
 - Greased Boots is now called Lubed Up, slides half as far, and you get a warning when somebody buys it or Heavy Load on you
-- Betting on yourself while you are in 1st pays double at most
+- While you are in 1st, any bet you make gets you double back at most
 - New item names: Lubed Up, Heavy Load, Performance Issues, Quick Screw, Premature, the Money Shot and more
 - Big clean-up: old leftover files are gone
 - The XP screen no longer gives away your reward before the bar gets there

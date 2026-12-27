@@ -1,4 +1,4 @@
-# Clocktower Minigames changelog
+# Rigged & Ready changelog
 
 ## v8.0.5-alpha (2026-12-27)
 - The game is called Rigged & Ready now, and everything is a casino: new maps, new menus, new models for all 14 characters. Your save, levels and looks carry over.

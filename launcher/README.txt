@@ -1,4 +1,4 @@
-CLOCKTOWER MINIGAMES LAUNCHER
+RIGGED & READY LAUNCHER
 
 1. Unzip this folder anywhere you like (for example your Desktop).
 2. Double-click Keyway.bat.

@@ -3,55 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clocktower Minigames: a party game for 2 to 6 players</title>
-<meta name="description" content="Eleven trials inside a giant clock tower. Bet your gears, throw your friends off things, cut the Master Key. For Windows, on one couch or online.">
+<title>Rigged &amp; Ready: a party game for 2 to 6 players</title>
+<meta name="description" content="Eleven trials inside a giant slot machine. Bet your chips, throw your friends off things, beat the house. For Windows, on one couch or online.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Clocktower Minigames">
-<meta property="og:description" content="Eleven trials inside a giant clock tower. Bet your gears, throw your friends off things, cut the Master Key. 2 to 6 players, on one couch or online.">
+<meta property="og:title" content="Rigged &amp; Ready">
+<meta property="og:description" content="Eleven trials inside a giant slot machine. Bet your chips, throw your friends off things, beat the house. 2 to 6 players, on one couch or online.">
 <meta property="og:url" content="https://cbass-lab.github.io/keyway-releases/">
 <meta property="og:image" content="https://cbass-lab.github.io/keyway-releases/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#17120c">
+<meta name="theme-color" content="#140a26">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lilita+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lilita+One&family=Playfair+Display+SC:wght@900&display=swap" rel="stylesheet">
 <style>
   :root {
     color-scheme: dark;
-    --bg: #17120c; --panel: #221a11; --line: #4a3a24;
-    --brass: #dbb870; --brass-deep: #a9833f; --ink: #f3e9d6; --muted: #c0b092;
+    --bg: #140a26; --panel: #21123d; --line: #43296f;
+    --gold: #f0c46a; --gold-deep: #c48f35; --cream: #fbe6cf; --ink: #f6efff; --muted: #bfb0da;
+    --sign: 'Playfair Display SC', Georgia, serif;
     --title: 'Lilita One', Fredoka, system-ui, sans-serif;
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 Fredoka, system-ui, sans-serif; }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-  a { color: var(--brass); }
-  a:focus-visible, summary:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; border-radius: 6px; }
+  a { color: var(--gold); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
   h1, h2, h3 { font-family: var(--title); font-weight: 400; margin: 0; text-wrap: balance; }
-  h2 { font-size: 34px; line-height: 1.15; color: var(--brass); }
+  h2 { font: 900 35px/1.15 var(--sign); font-variant-ligatures: none; color: var(--gold); }
   h3 { font-size: 20px; line-height: 1.25; letter-spacing: .2px; }
   p { margin: 0; }
   .muted { color: var(--muted); }
   section { padding-top: 64px; }
   .lead { color: var(--muted); max-width: 75ch; margin-top: 8px; }
 
-  .hero { background: linear-gradient(#2c2115, var(--bg)); border-bottom: 1px solid var(--line); overflow: hidden; }
+  .hero { background: linear-gradient(#3d1673, #1d0d3a); overflow: hidden; }
+  .bulbs { height: 22px; background: #0c0618 radial-gradient(circle, #fff3d0 0 3px, #ffc45e 4.5px, #ffb03a55 6px, transparent 9px) center / 27px 22px; border-block: 2px solid var(--gold-deep); }
   .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: 540px; position: relative; }
   .hero-text { padding: 48px 0; position: relative; z-index: 1; }
-  h1 { font-size: clamp(54px, 6.9vw, 74px); line-height: 1; max-width: 6.5em; letter-spacing: 1px; color: var(--brass); text-shadow: 0 4px 0 #5b4423; }
-  .tag { font-size: 21px; line-height: 1.45; margin: 14px 0 28px; max-width: 30ch; }
-  .hero-pic { position: absolute; left: 47%; top: 0; bottom: 0; width: 640px; background: url(img/hero.webp) center bottom / cover;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); }
-  .btn { display: inline-block; text-decoration: none; font: 600 21px Fredoka, system-ui, sans-serif; color: #24190b;
-    background: linear-gradient(#ecd08f, var(--brass) 45%, var(--brass-deep)); border-radius: 12px; padding: 16px 28px; box-shadow: 0 4px 0 #6b4f22; }
+  h1 { font: 900 clamp(60px, 7.6vw, 84px)/1 var(--sign); color: var(--cream); text-shadow: 0 4px 0 #1a0838; }
+  h1 span { color: var(--gold); }
+  .tag { font-size: 21px; line-height: 1.45; margin: 18px 0 28px; max-width: 25ch; text-wrap: balance; }
+  .hero-pic { position: absolute; left: 40%; top: 0; bottom: 0; width: 790px; background: url(img/hero.webp) center bottom / cover;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 18%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 18%, #000 88%, transparent); }
+  .btn { display: inline-block; text-decoration: none; font: 600 21px Fredoka, system-ui, sans-serif; color: #2a1206;
+    background: linear-gradient(#ffe0a0, var(--gold) 45%, var(--gold-deep)); border-radius: 12px; padding: 16px 28px; box-shadow: 0 4px 0 #7a4d12; }
   .btn:hover { filter: brightness(1.07); }
-  .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #6b4f22; }
+  .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #7a4d12; }
   .facts { margin-top: 18px; font-size: 15px; color: var(--muted); }
   .facts b { color: var(--ink); font-weight: 600; }
 
   .steps { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-  .steps li { border-top: 3px solid var(--brass-deep); padding-top: 14px; }
+  .steps li { border-top: 3px solid var(--gold-deep); padding-top: 14px; }
   .steps h3 { margin-bottom: 4px; }
   .note { margin-top: 24px; background: var(--panel); border-radius: 12px; padding: 14px 18px; font-size: 16px; }
 
@@ -79,7 +82,7 @@
   #log details { border-top: 1px solid var(--line); }
   #log details:last-child { border-bottom: 1px solid var(--line); }
   #log summary { cursor: pointer; padding: 12px 4px; font: 19px var(--title); }
-  #log summary:hover { color: var(--brass); }
+  #log summary:hover { color: var(--gold); }
   #log details ul { margin: 0 0 18px; }
 
   footer { margin-top: 72px; border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 15px; color: var(--muted); }
@@ -88,8 +91,8 @@
   @media (max-width: 820px) {
     .hero .wrap { display: block; min-height: 0; }
     .hero-text { padding: 32px 0 20px; }
-    h1 { font-size: min(13.3vw, 64px); }
-    .hero-pic { position: static; width: auto; height: 300px; margin: 0 -24px; background-position: center 85%;
+    h1 { font-size: min(15.5vw, 76px); }
+    .hero-pic { position: static; width: auto; height: clamp(300px, 52vw, 430px); margin: 0 -24px; background-position: center 12%;
       -webkit-mask-image: linear-gradient(transparent, #000 16%); mask-image: linear-gradient(transparent, #000 16%); }
     section { padding-top: 48px; }
     h2 { font-size: 30px; }
@@ -108,13 +111,14 @@
 <header class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <h1>CLOCKTOWER MINIGAMES</h1>
-      <p class="tag">You've been shrunk inside a giant clock tower. Bet your gears, win the trials, cut the Master Key.</p>
+      <h1>Rigged <span>&amp;</span><br>Ready</h1>
+      <p class="tag">You've been shrunk inside a giant slot machine. Bet your chips, win the trials, beat the house.</p>
       <a class="btn" href="https://github.com/CBASS-lab/keyway-releases/releases/latest/download/Keyway-Launcher.zip">Download the launcher</a>
       <p class="facts"><b id="ver">Latest version</b><span id="date"></span><br>Windows 10 or 11 · 2 to 6 players, on one couch or online</p>
     </div>
-    <div class="hero-pic" role="img" aria-label="Four of the characters in front of the big brass vault door"></div>
+    <div class="hero-pic" role="img" aria-label="Four of the characters around the betting table with their piles of chips"></div>
   </div>
+  <div class="bulbs"></div>
 </header>
 
 <main class="wrap">
@@ -122,10 +126,10 @@
     <h2>Get it running</h2>
     <ol class="steps">
       <li><h3>1. Unzip the launcher</h3><p class="muted">Put the folder anywhere you like, for example on your Desktop.</p></li>
-      <li><h3>2. Double-click Keyway.bat</h3><p class="muted">The first time, it downloads the game (<span id="size">about 700&nbsp;MB</span>) and starts it.</p></li>
+      <li><h3>2. Double-click Keyway.bat</h3><p class="muted">The first time, it downloads the game (<span id="size">about 1.1&nbsp;GB</span>) and starts it.</p></li>
       <li><h3>3. Always start it that way</h3><p class="muted">The launcher updates the game by itself. Your name, settings, levels and cosmetics stay.</p></li>
     </ol>
-    <p class="note"><b>"Windows protected your PC"?</b> Click <b>More info</b>, then <b>Run anyway</b>. Keyway is the game's old name, so you'll still see it on the launcher file.</p>
+    <p class="note"><b>"Windows protected your PC"?</b> Click <b>More info</b>, then <b>Run anyway</b>. Keyway is the game's old name, so you'll still see it on the files.</p>
   </section>
 
   <section class="two">
@@ -156,24 +160,24 @@
 
   <section id="trials">
     <h2>Ten trials and a finale</h2>
-    <p class="lead">Each one is a different room of the clock, and most get nastier the longer they run.</p>
+    <p class="lead">Each one is a different corner of the casino, and they get nastier the longer they run.</p>
     <div class="trials">
-      <div><img loading="lazy" src="img/marble-rally.webp" alt=""><h3>Marble Rally</h3><p>Race 3 km through loops and over lava. Chickens and boulders included.</p></div>
-      <div><img loading="lazy" src="img/spring-loaded.webp" alt=""><h3>Spring Loaded</h3><p>Belly-bump everyone off a swinging wheel.</p></div>
-      <div><img loading="lazy" src="img/clash-of-keys.webp" alt=""><h3>Clash of Keys</h3><p>A sword fight on a clock face. Mind the hand.</p></div>
-      <div><img loading="lazy" src="img/clockwork-climb.webp" alt=""><h3>Clockwork Climb</h3><p>Up the tower, with molten brass rising below you.</p></div>
-      <div><img loading="lazy" src="img/wrecking-ball.webp" alt=""><h3>Wrecking Ball</h3><p>Dodgeball. Catch one and the thrower loses a life.</p></div>
-      <div><img loading="lazy" src="img/brass-barrage.webp" alt=""><h3>Brass Barrage</h3><p>A shootout behind cover that won't stay put.</p></div>
-      <div><img loading="lazy" src="img/crown-control.webp" alt=""><h3>Crown Control</h3><p>Hold the middle alone, until somebody flips it.</p></div>
-      <div><img loading="lazy" src="img/gear-thief.webp" alt=""><h3>Gear Thief</h3><p>Hang on to the big gear while everyone hunts you.</p></div>
-      <div><img loading="lazy" src="img/coin-rush.webp" alt=""><h3>Coin Rush</h3><p>Shove coins over your edge. Dodge the giant one.</p></div>
-      <div><img loading="lazy" src="img/last-pin-standing.webp" alt=""><h3>Last Pin Standing</h3><p>Remember which tiles lit up. The rest drop.</p></div>
-      <div class="finale"><img loading="lazy" src="img/final-tick.webp" alt=""><div><h3>Final Tick</h3><p>The finale. Haul key blanks to the cutter before time runs out. Whoever has the most gears afterwards wins the match.</p></div></div>
+      <div><img loading="lazy" src="img/last-chip-standing.webp" alt=""><h3>Last Chip Standing</h3><p>Stand on the tiles that lit up. The rest drop.</p></div>
+      <div><img loading="lazy" src="img/golden-goose.webp" alt=""><h3>Golden Goose</h3><p>Stack eggs on your head and get past one very angry bird.</p></div>
+      <div><img loading="lazy" src="img/crap-shoot.webp" alt=""><h3>Crap Shoot</h3><p>A shootout with dice, behind cover that keeps moving.</p></div>
+      <div><img loading="lazy" src="img/jackpot-climb.webp" alt=""><h3>Jackpot Climb</h3><p>Climb to the bell with molten gold rising below you.</p></div>
+      <div><img loading="lazy" src="img/roulette-rally.webp" alt=""><h3>Roulette Rally</h3><p>Over 3 km of loops, jumps and big drops. Chickens and boulders included.</p></div>
+      <div><img loading="lazy" src="img/hit-me.webp" alt=""><h3>Hit Me</h3><p>Dodgeball. Catch one right before it hits you.</p></div>
+      <div><img loading="lazy" src="img/chip-thief.webp" alt=""><h3>Chip Thief</h3><p>Hang on to the giant chip while everyone hunts you.</p></div>
+      <div><img loading="lazy" src="img/royal-flush.webp" alt=""><h3>Royal Flush</h3><p>Hold the crown alone, until somebody flips the wheel.</p></div>
+      <div><img loading="lazy" src="img/cut-the-deck.webp" alt=""><h3>Cut the Deck</h3><p>A sword fight with giant keys. Mind the sweeping arm.</p></div>
+      <div><img loading="lazy" src="img/cash-out.webp" alt=""><h3>Cash Out</h3><p>Whoever has the most chips runs for the gold door. Everybody else shoots.</p></div>
+      <div class="finale"><img loading="lazy" src="img/final-table.webp" alt=""><div><h3>The Final Table</h3><p>The finale. Carry loose keys to the cutter and finish your Vault Key first. Whoever has the most chips afterwards wins the match.</p></div></div>
     </div>
     <div class="between">
-      <div><h3>Bet your gears</h3><p>Between trials, bet on yourself or a rival, pull the slot machine or sabotage a friend. Pretend gears only, no real money anywhere.</p></div>
+      <div><h3>Bet your chips</h3><p>Between trials, bet on yourself or a rival, pull the slot machine or sabotage a friend. Pretend chips only, no real money anywhere.</p></div>
       <div><h3>14 characters</h3><p>All open from the start. Each has its own weight, speed, power and perk.</p></div>
-      <div><h3>Things to wear</h3><p>Level up your characters and earn hats, wind-up keys, swords, trails and outfits.</p></div>
+      <div><h3>Things to wear</h3><p>Level up your characters and earn hats, wind-up keys, blades, trails and victory poses.</p></div>
     </div>
   </section>
 
@@ -208,7 +212,9 @@
 
   fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(text).then(JSON.parse).then(r => {
     const zip = r.assets.find(a => /^Keyway-v.*\.zip$/.test(a.name));
-    if (zip) $('size').textContent = Math.round(zip.size / 1048576) + '\u00a0MB';
+    if (!zip) return;
+    const mb = zip.size / 1048576;
+    $('size').textContent = mb < 1000 ? Math.round(mb) + '\u00a0MB' : (mb / 1024).toFixed(1) + '\u00a0GB';
   }).catch(() => {});
 
   // CHANGELOG.md: "## version (date)" followed by "- " lines, newest first. The release script adds to it.

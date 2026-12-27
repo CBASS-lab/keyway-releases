@@ -1,5 +1,16 @@
 # Rigged & Ready changelog
 
+## v8.0.5.1-alpha (2026-12-27)
+- Feet plant while you run instead of skating over the floor. At a full sprint there is still some sliding, less than before for almost everybody
+- Shoes stand on the painted floor in Chip Thief, Final Table and Hit Me
+- Greased Boots is now called Lubed Up, slides half as far, and you get a warning when somebody buys it or Heavy Load on you
+- Betting on yourself while you are in 1st pays double at most
+- New item names: Lubed Up, Heavy Load, Performance Issues, Quick Screw, Premature, the Money Shot and more
+- Big clean-up: old leftover files are gone
+- The XP screen no longer gives away your reward before the bar gets there
+- The kneeling victory pose no longer pushes fingers through the floor
+- Everyone needs this version to play together online.
+
 ## v8.0.5-alpha (2026-12-27)
 - The game is called Rigged & Ready now, and everything is a casino: new maps, new menus, new models for all 14 characters. Your save, levels and looks carry over.
 - New trial, Cash Out: the player with the most chips runs for the gold door while everybody else shoots. It takes the place of Run Down.

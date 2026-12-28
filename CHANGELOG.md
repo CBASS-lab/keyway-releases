@@ -1,5 +1,18 @@
 # Rigged & Ready changelog
 
+## v8.0.5.3-alpha (2026-12-28)
+- New Characters page: a real 3D machine. Spin the wheel of faces or pull the lever, and your character rides up on a lift in their victory pose.
+- The first character on the main menu is the one you played last, wearing your kit.
+- The main menu shows your banked chips.
+- Online: feet stay on the ground when friends run, sprint and stop, instead of sliding.
+- Shoes sit on the floor, hands lie on the table, and hats stay on heads.
+- Bellies wobble less.
+- Sabotage warnings are big enough to read.
+- Rivals show through the machine in the Final Table.
+- Words in Cut the Deck keep clear of names and hearts.
+- Joining a game with an older version now tells you to update.
+- Everyone needs this version to play together online.
+
 ## v8.0.5.2-alpha (2026-12-27)
 - Fixed: the keyboard and controllers could stay dead for the whole game when another window was in front while the game started. They wake up now
 - The main menu is a real 3D stage, with your five characters standing on it

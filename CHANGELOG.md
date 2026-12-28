@@ -1,5 +1,19 @@
 # Rigged & Ready changelog
 
+## v8.0.5.2-alpha (2026-12-27)
+- Fixed: the keyboard and controllers could stay dead for the whole game when another window was in front while the game started. They wake up now
+- The main menu is a real 3D stage, with your five characters standing on it
+- Everybody at the table stands relaxed, hands on the rail, each in their own way
+- One clear note when a player drops out or comes back, and it no longer covers the trial name
+- The YOU arrow shows in front of shelves and machines
+- Cut the Deck: names and hearts no longer pile up when players stand close
+- Six at the table: name tags leave room for the X buttons and for hats
+- The flames on the Horned Helm stay on the horns
+- The leader's crown on the results machine is gold again, and 4th place and the small lines are easier to read
+- The XP screen no longer shows an empty reward box
+- Dark buttons stay readable under the mouse
+- Everyone needs this version to play together online.
+
 ## v8.0.5.1-alpha (2026-12-27)
 - Feet plant while you run instead of skating over the floor. At a full sprint there is still some sliding, less than before for almost everybody
 - Shoes stand on the painted floor in Chip Thief, Final Table and Hit Me

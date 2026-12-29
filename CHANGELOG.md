@@ -104,7 +104,6 @@
 - Brass Barrage: the CPUs play fair now. Low levels aim worse, react slower and dodge less, and they don't all pick on the same player.
 - Brass Barrage: more walls to hide behind, and a low wall around the edge, so nobody falls off anymore.
 - Old King Ratchet is weaker: his shoves and throws hit softer, and he's easier to shove.
-- Pip's arms look right again.
 - Everyone needs this version to play together online.
 
 ## v8.0.3-alpha (2026-12-24)
@@ -126,7 +125,7 @@
 - Coin Rush: coins are easier to push over your edge.
 - Betting pays a bit more, and the slot machine does too. The chances are the same as before.
 - When you lose, the slot machine tells you what it thinks of you, right on its sign.
-- Twelve new cosmetics that move: Top Hat, Golden Crown, Antenna, Traffic Cone, Pip's and Rivet's hats, swords for Rivet and Gilda, and keys for Cogsworth, Ratchet, Brassbeard and everybody.
+- Twelve new cosmetics that move: Top Hat, Golden Crown, Antenna, Traffic Cone, Rivet's hat, swords for Rivet and Gilda, and keys for Cogsworth, Ratchet, Brassbeard and everybody.
 - Everyone needs this version to play together online.
 
 ## v8.0.1-alpha (2026-12-24)

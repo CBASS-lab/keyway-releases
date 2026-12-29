@@ -1,5 +1,18 @@
 # Rigged & Ready changelog
 
+## v8.0.5.4-alpha (2026-12-28)
+- About 280 bug fixes all over the game: online play, controllers, menus, the lobby, replays, saves and every trial.
+- Online: button presses no longer get lost on a bad connection.
+- New victory moves for all 14 characters, with props. You see them on the Characters page, after a trial win and at the vault, and your friends see them too.
+- The winner's close-up at the vault stays up for at least 2 seconds, even when somebody mashes buttons.
+- All 38 hats sit right on every head. The Cheese Wedge, Chip Stack, Disco Ball, Rubber Duck, Toilet Plunger and Vault Dial have new models.
+- Roulette Rally: if you are far behind, you no longer fall again and again in the same bend.
+- Perks do what they say: Rivet's throws, and Nova and Aurora in Jackpot Climb.
+- Chip Thief: walls stop shoves.
+- If the finale is skipped, everybody gets their bets back.
+- Runs a bit faster on Low.
+- Everyone needs this version to play together online.
+
 ## v8.0.5.3-alpha (2026-12-28)
 - New Characters page: a real 3D machine. Spin the wheel of faces or pull the lever, and your character rides up on a lift in their victory pose.
 - The first character on the main menu is the one you played last, wearing your kit.

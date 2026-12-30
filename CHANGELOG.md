@@ -1,5 +1,23 @@
 # Rigged & Ready changelog
 
+## v8.0.5.5-alpha (2026-12-30)
+- New models for 13 of the 14 characters: Tink, Hex, Brassbeard, Sprocket, Nova, Old King Ratchet, Rivet, Gilda, Cogsworth, Wisp, Ember, Aurora, and Pip, who is called Vinny now. Stats, perks and items are the same.
+- Two new trials: The Heist (two teams rob each other's vault) takes Jackpot Climb's place, and The House (one runs the machine, the rest get mugged) takes Chip Thief's. The old two are still in Practice.
+- New betting table: everybody sits at it, characters walk up to the camera and back when you change their looks, and the chip piles show how many chips you really have.
+- The slot machine's lever is lit up, and the machine heckles you if you ready up without pulling it.
+- New: Big Drop. Three of your own pulls earn you one drop: pick a tube and watch your chips fall.
+- Roulette Rally: five tracks, each with its own look, and six new items. Races are longer, about two and a half to three minutes.
+- Cash Out: a vault door ending, chip stacks that break, traps the shooters can set off, hold to keep firing, and hits you can see, hear and feel.
+- Royal Flush: two flip buttons instead of one, and they open earlier.
+- Golden Goose: calmer. Mother Goose and the hot eggs each come once per round.
+- The host can pick each CPU's character at the table.
+- CPUs on the low levels are weaker, and every level is a real step.
+- Sabotages stack.
+- Edgier words all over the game. Keep It Clean still hides the swearing.
+- Victory moves have better timing, and coats and skirts move with the legs.
+- Many bug fixes: settings when the host leaves, the mouse pointer, hats, hits online, and more.
+- Everyone needs this version to play together online.
+
 ## v8.0.5.4-alpha (2026-12-28)
 - About 280 bug fixes all over the game: online play, controllers, menus, the lobby, replays, saves and every trial.
 - Online: button presses no longer get lost on a bad connection.

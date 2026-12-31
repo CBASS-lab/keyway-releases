@@ -1,5 +1,19 @@
 # Rigged & Ready changelog
 
+## v8.0.5.6-alpha (2026-12-30)
+- About 70 bug fixes, most of them in The Heist, The House, Cash Out, Roulette Rally and Golden Goose.
+- New: steam bottles drop in six of the games, about 3 a match. Grab one and your own Big Drop moves up a step.
+- Roulette Rally: with short rounds a race can be finished again.
+- If your controller dies or your connection drops, you get your own seat back instead of coming in as a new player.
+- Warnings always sit above the player they are for and no longer cover anybody's name.
+- Nova, Aurora, Ember and Wisp are a bit slimmer up top.
+- Hats fit the new characters better, and hands no longer poke through the ghost sheet.
+- Extra Protection you paid for and didn't use now survives a fall.
+- CPUs run on the spot less, step off blinking trapdoors and get past jumps they kept failing.
+- Two people on one PC: Ready counts on the first press, and one player's clicks no longer press things for the other.
+- Royal Flush runs a little smoother than in 8.0.5.5.
+- Everyone needs this version to play together online.
+
 ## v8.0.5.5-alpha (2026-12-30)
 - New models for 13 of the 14 characters: Tink, Hex, Brassbeard, Sprocket, Nova, Old King Ratchet, Rivet, Gilda, Cogsworth, Wisp, Ember, Aurora, and Pip, who is called Vinny now. Stats, perks and items are the same.
 - Two new trials: The Heist (two teams rob each other's vault) takes Jackpot Climb's place, and The House (one runs the machine, the rest get mugged) takes Chip Thief's. The old two are still in Practice.

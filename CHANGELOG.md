@@ -1,5 +1,22 @@
 # Rigged & Ready changelog
 
+## v8.1.0.1-alpha (2027-01-01)
+- The game is called Slot Shaming now. Your save, levels and looks carry over.
+- New: voices. An announcer, all 14 characters, and quiet grunts for hits, throws and jumps. Characters only say about two short lines per game. Turn voices down, off or announcer only in the settings. Captions are there too.
+- New: the guy at the slot machine outside. If he wins, everybody gets chips. If he loses, the next game gets nasty.
+- Two new games: Off the Wall, and The Last Pull as the new finale.
+- Roulette Rally now runs inside the giant slot machine, with more maps.
+- Main menu, lobby, betting table and results are casino machines now. The betting machine has Bets, Sabotage and Cheats.
+- Vote on the next game. The last one can come back for a rematch, once.
+- Five new High Roller rules.
+- Back out of Ready at the last second too often and you get nerfed, and everybody hears about it.
+- Faces move: blinking, talking, pain and smiles. New victory moves and a looser walk. Gilda's face is fuller.
+- Grab, stack and throw the chips in the menu.
+- The music follows the match, and each game has its own track.
+- Joining a game freezes the picture for a shorter time.
+- Many bug fixes.
+- Everyone needs this version to play together online. This update is a full download of about 1.4 GB.
+
 ## v8.0.5.6-alpha (2026-12-30)
 - About 70 bug fixes, most of them in The Heist, The House, Cash Out, Roulette Rally and Golden Goose.
 - New: steam bottles drop in six of the games, about 3 a match. Grab one and your own Big Drop moves up a step.

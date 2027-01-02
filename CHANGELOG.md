@@ -1,4 +1,4 @@
-# Rigged & Ready changelog
+# Slot Shaming changelog
 
 ## v8.1.0.1-alpha (2027-01-01)
 - The game is called Slot Shaming now. Your save, levels and looks carry over.

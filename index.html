@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rigged &amp; Ready: a party game for 2 to 6 players</title>
-<meta name="description" content="Eleven trials inside a giant slot machine. Bet your chips, throw your friends off things, beat the house. For Windows, on one couch or online.">
+<title>Slot Shaming: a party game for 2 to 6 players</title>
+<meta name="description" content="Twelve trials inside a giant slot machine. Bet your chips, throw your friends off things, beat the house. For Windows, on one couch or online.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rigged &amp; Ready">
-<meta property="og:description" content="Eleven trials inside a giant slot machine. Bet your chips, throw your friends off things, beat the house. 2 to 6 players, on one couch or online.">
+<meta property="og:title" content="Slot Shaming">
+<meta property="og:description" content="Twelve trials inside a giant slot machine. Bet your chips, throw your friends off things, beat the house. 2 to 6 players, on one couch or online.">
 <meta property="og:url" content="https://cbass-lab.github.io/keyway-releases/">
 <meta property="og:image" content="https://cbass-lab.github.io/keyway-releases/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -69,7 +69,7 @@
   .trials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 22px; margin-top: 26px; }
   .trials img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; margin-bottom: 10px; background: var(--panel); }
   .trials p { color: var(--muted); font-size: 16px; line-height: 1.4; }
-  .finale { grid-column: span 2; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; }
+  .finale { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; }
   .finale img { margin: 0; }
   .between { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 44px; }
   .between p { color: var(--muted); margin-top: 4px; }
@@ -111,7 +111,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <h1>Rigged <span>&amp;</span><br>Ready</h1>
+      <h1>Slot<br><span>Shaming</span></h1>
       <p class="tag">You've been shrunk inside a giant slot machine. Bet your chips, win the trials, beat the house.</p>
       <a class="btn" href="https://github.com/CBASS-lab/keyway-releases/releases/latest/download/Keyway-Launcher.zip">Download the launcher</a>
       <p class="facts"><b id="ver">Latest version</b><span id="date"></span><br>Windows 10 or 11 · 2 to 6 players, on one couch or online</p>
@@ -126,7 +126,7 @@
     <h2>Get it running</h2>
     <ol class="steps">
       <li><h3>1. Unzip the launcher</h3><p class="muted">Put the folder anywhere you like, for example on your Desktop.</p></li>
-      <li><h3>2. Double-click Keyway.bat</h3><p class="muted">The first time, it downloads the game (<span id="size">about 1.1&nbsp;GB</span>) and starts it.</p></li>
+      <li><h3>2. Double-click Keyway.bat</h3><p class="muted">The first time, it downloads the game (<span id="size">about 1.4&nbsp;GB</span>) and starts it.</p></li>
       <li><h3>3. Always start it that way</h3><p class="muted">The launcher updates the game by itself. Your name, settings, levels and cosmetics stay.</p></li>
     </ol>
     <p class="note"><b>"Windows protected your PC"?</b> Click <b>More info</b>, then <b>Run anyway</b>. Keyway is the game's old name, so you'll still see it on the files.</p>
@@ -159,23 +159,24 @@
   </section>
 
   <section id="trials">
-    <h2>Ten trials and a finale</h2>
-    <p class="lead">Each one is a different corner of the casino, and they get nastier the longer they run.</p>
+    <h2>Eleven trials and a finale</h2>
+    <p class="lead">Each one is a different corner of the casino, and they get nastier the longer they run. You vote on what's next.</p>
     <div class="trials">
       <div><img loading="lazy" src="img/last-chip-standing.webp" alt=""><h3>Last Chip Standing</h3><p>The floor quits on you. Be the last one up.</p></div>
       <div><img loading="lazy" src="img/golden-goose.webp" alt=""><h3>Golden Goose</h3><p>Stack eggs on your head before a very angry bird shows up.</p></div>
       <div><img loading="lazy" src="img/crap-shoot.webp" alt=""><h3>Crap Shoot</h3><p>Flying dice. Your cover has other plans.</p></div>
       <div><img loading="lazy" src="img/the-heist.webp" alt=""><h3>The Heist</h3><p>Two teams. Rob their vault, guard yours, blame your team.</p></div>
-      <div><img loading="lazy" src="img/roulette-rally.webp" alt=""><h3>Roulette Rally</h3><p>Five huge tracks of loops, jumps and drops. Stay on. Most of you won't.</p></div>
+      <div><img loading="lazy" src="img/roulette-rally.webp" alt=""><h3>Roulette Rally</h3><p>Huge tracks of loops, jumps and drops, all inside the machine. Stay on. Most of you won't.</p></div>
       <div><img loading="lazy" src="img/hit-me.webp" alt=""><h3>Hit Me</h3><p>Dodgeball next to a cliff. Aim for the face.</p></div>
       <div><img loading="lazy" src="img/the-house.webp" alt=""><h3>The House</h3><p>One of you runs the slot machine. The rest get mugged by it.</p></div>
       <div><img loading="lazy" src="img/royal-flush.webp" alt=""><h3>Royal Flush</h3><p>Hold the middle. Evict everybody else. Watch the flip buttons.</p></div>
       <div><img loading="lazy" src="img/cut-the-deck.webp" alt=""><h3>Cut the Deck</h3><p>Big keys, bad manners. Hit everybody.</p></div>
       <div><img loading="lazy" src="img/cash-out.webp" alt=""><h3>Cash Out</h3><p>The leader climbs. Everybody else gets a gun.</p></div>
-      <div class="finale"><img loading="lazy" src="img/final-table.webp" alt=""><div><h3>The Final Table</h3><p>The finale. Carry loose keys to the cutter and finish your Vault Key first. Whoever has the most chips afterwards wins the match.</p></div></div>
+      <div><img loading="lazy" src="img/off-the-wall.webp" alt=""><h3>Off the Wall</h3><p>Climb up the inside of the machine. Kick whoever is below you.</p></div>
+      <div class="finale"><img loading="lazy" src="img/the-last-pull.webp" alt=""><div><h3>The Last Pull</h3><p>The finale. Fight on top of the giant reels with bombs, hammers and giants. Last one standing wins it. Whoever has the most chips afterwards wins the match.</p></div></div>
     </div>
     <div class="between">
-      <div><h3>Bet your chips</h3><p>Between trials, bet on yourself or a rival, sabotage a friend or pull the slot machine. Three pulls earn you a Big Drop. Pretend chips only, no real money anywhere.</p></div>
+      <div><h3>Bet your chips</h3><p>Between trials, bet on yourself or a rival, sabotage a friend, cheat a little or pull the slot machine. Three pulls earn you a Big Drop. Pretend chips only, no real money anywhere.</p></div>
       <div><h3>14 characters</h3><p>All open from the start. Each has its own weight, speed, power and perk.</p></div>
       <div><h3>Things to wear</h3><p>Level up your characters and earn hats, wind-up keys, blades, trails and victory poses.</p></div>
     </div>

@@ -1,10 +1,10 @@
-# Rigged & Ready
+# Slot Shaming
 
 A party game for 2 to 6 players, on one couch or online. You've been shrunk inside a giant slot machine: bet your chips, win the trials, beat the house.
 
 **[Download page](https://cbass-lab.github.io/keyway-releases/)** · [Launcher](https://github.com/CBASS-lab/keyway-releases/releases/latest/download/Keyway-Launcher.zip) · [Changelog](CHANGELOG.md)
 
-![Rigged & Ready: the characters around the betting table](img/share.jpg)
+![Slot Shaming: the characters around the betting table](img/share.jpg)
 
 ## Install (Windows 10 or 11)
 

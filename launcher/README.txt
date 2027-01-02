@@ -1,4 +1,4 @@
-RIGGED & READY LAUNCHER
+SLOT SHAMING LAUNCHER
 
 1. Unzip this folder anywhere you like (for example your Desktop).
 2. Double-click Keyway.bat.
